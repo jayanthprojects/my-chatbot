@@ -12,7 +12,7 @@ from .security import encrypt_text
 from .google_drive import list_accounts, list_drive_files, model_candidates
 from .inference import ollama_tags, ollama_chat, hosted_chat
 
-SCOPES = ["openid", "email", "https://www.googleapis.com/auth/drive.readonly"]
+SCOPES = ["openid", "https://www.googleapis.com/auth/userinfo.email", "https://www.googleapis.com/auth/drive.readonly"]
 app = FastAPI(title="My AI Chatbot API", version="0.1.0")
 app.add_middleware(CORSMiddleware, allow_origins=[config.FRONTEND_URL], allow_credentials=True, allow_methods=["GET", "POST"], allow_headers=["*"])
 
