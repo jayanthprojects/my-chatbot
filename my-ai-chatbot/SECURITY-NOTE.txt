@@ -1,0 +1,7 @@
+SECURITY
+
+The OAuth JSON uploaded in this conversation contained a client secret. That secret is treated as exposed and is NOT included in this project ZIP. Revoke/rotate it in Google Cloud Console before using the project.
+
+The OAuth Client ID is public configuration and is prefilled in backend/.env.example. Paste the NEW client secret only into your private backend/.env file. Never place secrets in frontend code or commit them to Git.
+
+backend/.env is ignored by .gitignore. Do not remove that ignore rule.
